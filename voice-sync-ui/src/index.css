@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+
+@tailwind utilities;
+
+:root {
+  background-color: #0f172a; /* Dark Slate Blue */
+  color: white;
+  margin: 0;
+  overflow: hidden; /* Prevent scrollbars */
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
