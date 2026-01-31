@@ -3,7 +3,6 @@
 A real-time, low-latency speech-to-text application powered by **Google Gemini 2.0 Flash**. 
 This project features a dual-architecture with a React frontend (Vite) and a Node.js WebSocket backend.
 
-![Project Demo](https://placehold.co/600x400?text=Insert+Demo+Screenshot+Here)
 
 ## 🚀 Features
 - **Real-Time Transcription:** Sub-millisecond streaming using WebSockets.
